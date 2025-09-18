@@ -632,7 +632,7 @@ def cmd_rebase(args):
 
     # Push the rebased branch
     print(f"Pushing rebased branch...")
-    run_cmd(f"git push origin HEAD:refs/heads/{remote_branch}")
+    run_cmd(f"git push --no-verify origin HEAD:refs/heads/{remote_branch}")
 
     # Squash back to original branch
     print("Squashing back to original branch...")
